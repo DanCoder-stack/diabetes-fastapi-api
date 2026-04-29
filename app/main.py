@@ -4,10 +4,14 @@ import joblib
 import numpy as np
 import pandas as pd
 
+from pathlib import Path
 
-app = FastAPI(title="Diabetes Prediction API")
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "database_logreg.pkl"
 
-diabetes_logreg = joblib.load("diabetes_logreg.pkl")
+#app = FastAPI(title="Diabetes Prediction API")
+
+diabetes_logreg = joblib.load(MODEL_PATH)
 
 
 class Patient(BaseModel):
