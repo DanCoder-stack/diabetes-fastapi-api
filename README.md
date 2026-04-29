@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🩺 Diabetes Risk Prediction API
 
 A machine learning project that predicts the probability of diabetes based on patient health metrics using a trained classification model and a REST API built with FastAPI.
@@ -37,3 +38,7 @@ Swagger UI testing interface
 POST /predict
 
 Request:
+=======
+# diabetes-fastapi-api
+Diabetes risk prediction api
+>>>>>>> b4945c45e4ae3e5bd53f6bd9127e954034626fe1
